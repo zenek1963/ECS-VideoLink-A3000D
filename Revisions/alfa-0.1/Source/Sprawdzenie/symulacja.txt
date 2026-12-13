@@ -1,0 +1,4 @@
+PASS 4096 RGB444 colours, recovered-clock period 35.242 ns
+PASS 4096 RGB444 colours, recovered-clock period 34.921 ns
+PASS 8192 colours, 1452 crop/sync samples, normal and inverted polarities, 16 outputs Hi-Z
+ecs/src/Sprawdzenie/tb_ecs.sv:68: $finish called at 394372794 (1ps)

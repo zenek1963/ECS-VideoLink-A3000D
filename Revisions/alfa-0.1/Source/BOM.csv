@@ -1,0 +1,19 @@
+Oznaczenia,Liczba,Wartość,Footprint,MPN / wykonanie
+J1,1,VideoRear36,ECS_VideoLink:VideoRear36,"pola PCB, selektywne twarde złoto"
+J2,1,VideoFront36,ECS_VideoLink:VideoFront36,"pola PCB, selektywne twarde złoto"
+"U1, U2, U10",3,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,SN74LVC244APWR
+U3,1,NB3N3020DTR2G,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,NB3N3020DTR2G
+U4,1,SN74LVC1G00DBVR,Package_TO_SOT_SMD:SOT-23-5,SN74LVC1G00DBVR
+"U8, U9",2,SN74AVC8T245PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,SN74AVC8T245PWR
+U12,1,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,TLV75533PDBVR
+U13,1,TLV75515PDBVR,Package_TO_SOT_SMD:SOT-23-5,TLV75515PDBVR
+Q1,1,"2N7002,215",Package_TO_SOT_SMD:SOT-23,"2N7002,215"
+R18,1,10k,Resistor_SMD:R_0603_1608Metric,"1%, 0603, min. 0.063 W"
+R19,1,2k2,Resistor_SMD:R_0603_1608Metric,"1%, 0603, min. 0.063 W"
+"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R20",17,33R,Resistor_SMD:R_0603_1608Metric,"1%, 0603, min. 0.063 W"
+J3,1,FH34SRJ-40S-0.5SH(50),ECS_VideoLink:Hirose_FH34SRJ-40S-0.5SH,FH34SRJ-40S-0.5SH(50)
+"C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12",11,100n,Capacitor_SMD:C_0603_1608Metric,"X7R, 10 V lub więcej"
+"C17, C18, C19, C20",4,4u7 X7R 10V,Capacitor_SMD:C_0805_2012Metric,"X7R, 10 V lub więcej"
+TP1,1,REF7,TestPoint:TestPoint_Pad_D1.0mm,pole pomiarowe PCB
+TP2,1,REF28,TestPoint:TestPoint_Pad_D1.0mm,pole pomiarowe PCB
+TP3,1,GND,TestPoint:TestPoint_Pad_D1.0mm,pole pomiarowe PCB

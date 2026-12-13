@@ -1,0 +1,52 @@
+{
+  "pcb": "A3000D ECS VideoLink ALFA 0.1",
+  "KiCad": "10.0.8",
+  "footprints": 50,
+  "pcb_mm": [
+    110,
+    75,
+    1.6
+  ],
+  "copper_layers": 4,
+  "edge_sections": [
+    36,
+    36
+  ],
+  "physical_fingers_per_side": [
+    18,
+    18
+  ],
+  "verified_copper_fingers_against_gerbers": 72,
+  "FPC_contacts_compared_to_AGA_02_netlist": 40,
+  "FPC_pitch_mm": 0.5,
+  "FPC_IO_1V5_in_to_FPGA": 12,
+  "FPC_IO_3V3_in_to_FPGA": 4,
+  "FPC_IO_3V3_out_from_FPGA": 1,
+  "common_logic_IO": 17,
+  "gnd_contacts_FPC": 23,
+  "source_resistors": 16,
+  "data_plane_segments": {
+    "F.Cu": 596,
+    "B.Cu": 62,
+    "In2.Cu": 5
+  },
+  "through_vias": 125,
+  "holes_in_smd_pads": 0,
+  "connector_paste_apertures": 42,
+  "ERC_errors_warnings": 0,
+  "DRC_errors_warnings": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "palette_cases_nominal_clock": {
+    "PAL": 4096,
+    "NTSC": 4096
+  },
+  "physical_test": false,
+  "Vivado_implementation_in_carrier": false,
+  "capture_primitive_interfaces_elaborated": true,
+  "raster_samples": 2090496,
+  "raster_fields": 4,
+  "clock_loss_and_reacquisition_logic_test": true,
+  "XDC_distinct_user_IO": 17,
+  "Vivado_design_timing_closed": false
+}

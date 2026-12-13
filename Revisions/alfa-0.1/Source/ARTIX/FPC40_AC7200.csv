@@ -1,0 +1,41 @@
+pin_FPC40,sygnał,V,kierunek,styk_bazy_E43a_propozycja,kula_XC7A200T,funkcja_kuli
+1,LINK_D0,1.5,adapter → ARTIX,J1.35,Y8,IO_L23P_T3_34
+2,GND,0,wspólna masa,GND,—,—
+3,LINK_D1,1.5,adapter → ARTIX,J1.37,Y7,IO_L23N_T3_34
+4,GND,0,wspólna masa,GND,—,—
+5,LINK_D2,1.5,adapter → ARTIX,J1.36,AB7,IO_L20P_T3_34
+6,GND,0,wspólna masa,GND,—,—
+7,LINK_D3,1.5,adapter → ARTIX,J1.38,AB6,IO_L20N_T3_34
+8,GND,0,wspólna masa,GND,—,—
+9,LINK_D4,1.5,adapter → ARTIX,J1.43,Y6,IO_L18P_T2_34
+10,GND,0,wspólna masa,GND,—,—
+11,LINK_D5,1.5,adapter → ARTIX,J1.41,AA6,IO_L18N_T2_34
+12,GND,0,wspólna masa,GND,—,—
+13,LINK_D6,1.5,adapter → ARTIX,J1.44,V9,IO_L21P_T3_DQS_34
+14,GND,0,wspólna masa,GND,—,—
+15,LINK_D7,1.5,adapter → ARTIX,J1.42,V8,IO_L21N_T3_DQS_34
+16,GND,0,wspólna masa,GND,—,—
+17,LINK_D8,1.5,adapter → ARTIX,J1.45,V7,IO_L19P_T3_34
+18,GND,0,wspólna masa,GND,—,—
+19,LINK_D9,1.5,adapter → ARTIX,J1.46,AA8,IO_L22P_T3_34
+20,GND,0,wspólna masa,GND,—,—
+21,LINK_D10,1.5,adapter → ARTIX,J1.48,AB8,IO_L22N_T3_34
+22,GND,0,wspólna masa,GND,—,—
+23,LINK_D11,1.5,adapter → ARTIX,J1.56,W9,IO_L24P_T3_34
+24,GND,0,wspólna masa,GND,—,—
+25,LINK_CLK,3.3,adapter → ARTIX,J3.54,K18,IO_L13P_T2_MRCC_15
+26,GND,0,wspólna masa,GND,—,—
+27,LINK_HS,3.3,adapter → ARTIX,J3.65,L14,IO_L22P_T3_A17_15
+28,GND,0,wspólna masa,GND,—,—
+29,LINK_VS,3.3,adapter → ARTIX,J3.66,N19,IO_L17N_T2_A25_15
+30,GND,0,wspólna masa,GND,—,—
+31,LINK_BL,3.3,adapter → ARTIX,J3.67,L15,IO_L22N_T3_A16_15
+32,GND,0,wspólna masa,GND,—,—
+33,LINK_EN,3.3,ARTIX → adapter,J3.68,N18,IO_L17P_T2_A26_15
+34,GND,0,wspólna masa,GND,—,—
+35,GND,0,wspólna masa,GND,—,—
+36,GND,0,wspólna masa,GND,—,—
+37,GND,0,wspólna masa,GND,—,—
+38,GND,0,wspólna masa,GND,—,—
+39,GND,0,wspólna masa,GND,—,—
+40,GND,0,wspólna masa,GND,—,—

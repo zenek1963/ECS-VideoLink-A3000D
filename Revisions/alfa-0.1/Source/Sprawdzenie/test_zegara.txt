@@ -1,0 +1,2 @@
+PASS enable before clock, settling delay, clock loss at fixed LINK_EN, reacquisition and disable
+ecs/src/Sprawdzenie/tb_clock.sv:24: $finish called at 30226003000 (1ps)

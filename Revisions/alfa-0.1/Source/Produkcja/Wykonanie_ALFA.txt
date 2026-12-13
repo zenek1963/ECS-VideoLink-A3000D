@@ -1,0 +1,10 @@
+ECS VideoLink ALFA 0.1 — Amiga 3000 Desktop
+
+PCB 110,00 × 75,00 mm, FR-4, grubość po wykonaniu 1,60 mm. Cztery warstwy.
+L1 sygnały i elementy SMD, L2 płaszczyzna masy, L3 płaszczyzna 3,3 V oraz odcinki OE_N, L4 sygnały.
+Złącze płyty córki ma dwa języki 36-pinowe. Każdy ma 18 styków z każdej strony. Osie odpowiadających sobie pozycji są odległe o 53,34 mm.
+Szerokość każdego języka 47,98 mm, od krawędzi wsuwanej do stopnia 7,62 mm, raster styków 2,54 mm. Piny parzyste są od strony elementów F.Cu.
+Dla obu języków zamówić selektywne twarde złoto kontaktowe na obu stronach i fazowanie krawędzi wsuwanej. Z wykonawcą ustalić fazę dla laminatu 1,6 mm oraz technologię galwaniczną i panelizację. Ogólne wykończenie PCB przewidziano jako ENIG.
+Pola stykowe J1/J2 mają otwarcia maski i są pozbawione pasty. J3 to Hirose FH34SRJ-40S-0.5SH(50) SMD na F.Cu. Szablon nominalnie 0,10 mm; na wyprowadzenia FPC otwory 0,25 × 0,65 mm, na dwie kotwy 0,40 × 0,80 mm.
+Wymiar płytki jest liczony po osi frezowania Gerbera Edge.Cuts. Otwory 0,35 mm są metalizowanymi przelotkami. TP1–TP3 i styki J1/J2 są polami PCB.
+Pierwsza sztuka służy do sprawdzenia dopasowania, kierunku taśmy i okna fazy na docelowej A3000D.

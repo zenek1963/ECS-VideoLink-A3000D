@@ -1,0 +1,2 @@
+PASS 4 complete test fields, 2090496 samples, alternating line lengths and half-line VS offset
+ecs/src/Sprawdzenie/tb_raster.sv:49: $finish called at 4181029100 (1ps)
